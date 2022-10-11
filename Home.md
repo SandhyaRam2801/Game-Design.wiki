@@ -7,7 +7,7 @@ The beginning of the game, the story shifts to 2020 JAN (pandemic) in India. Her
 •	Ether (spirit)
 •	Prithvi (Earth)
 •	Teja (fire)
-   ![](https://www.pinterest.com/pin/332914597434522673/)
+ 
 The Qing people -----came to know about the future problem and its solution [5 gems]so they wanted it and also tried to steel our mahaboota. For the safety of the gem, it was separated to five locations according to their name. the combination of it has the power to solve the infection and the infected people in 2020.
 
 Now yash has the water gem, which his grandfather wanted him to protect and use it for the society. The next day everything happening in his life was great, but he doesn’t know where to start with, he is left with a place name where his grandfather got the first gem. That place the first puzzle starts.
@@ -19,11 +19,11 @@ Where he meets a girl( with rest of the pages of his diary which his grandfather
 They will get to know the location of second gem and move towards it. Meanwhile thieves gang members all so tries to get all the gems from the second level.
 
 In 2nd level both the gang will meet (yash and thieves) where we will have some fight scenes and weapons. Yash and the girl will escape from that place but while the fight hero would have lost the water gem, he had, the only thing he had is some guns and some ammo. He will proceed to the 2nd level of the game with the help of the diary. 
-END OF THE GAME: HE WILL COMBINE ALL THE GEMS AND CURE THE INFECTION.
+## END OF THE GAME: HE WILL COMBINE ALL THE GEMS AND CURE THE INFECTION.
 
-CHARACTER IMAGE AND SPECS
+## CHARACTER IMAGE AND SPECS
 
-HERO:
+## HERO:
   
 
 Characteristics
@@ -35,11 +35,10 @@ Stealing to complete missions
 Finding places to hide
 Solving the puzzles
 
-Mechanics
-Walk
- 
- 
 
+ 
+ 
+## Side Character:
 High health score
 Defense
 Stealing
@@ -65,7 +64,7 @@ Knowledge of healing herbs
    
 
 
-
+## Villain:
 Attack and defense
 Most powerful character
 Best weapons and armor
@@ -79,6 +78,6 @@ Spread diseases
 Multiple damages simultaneously
 Body suit holder
 
-GAME MECH
- Hit points
+## GAME MECH
+Hit points
 Fog of war
