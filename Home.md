@@ -20,11 +20,11 @@ Where he meets a girl( with rest of the pages of his diary which his grandfather
 They will get to know the location of second gem and move towards it. Meanwhile thieves gang members all so tries to get all the gems from the second level.<br>
 
 In 2nd level both the gang will meet (yash and thieves) where we will have some fight scenes and weapons. Yash and the girl will escape from that place but while the fight hero would have lost the water gem, he had, the only thing he had is some guns and some ammo. He will proceed to the 2nd level of the game with the help of the diary. <br><br>
-## END OF THE GAME: HE WILL COMBINE ALL THE GEMS AND CURE THE INFECTION.<br><br>
+### END OF THE GAME: HE WILL COMBINE ALL THE GEMS AND CURE THE INFECTION.<br><br>
 
 ## CHARACTER IMAGE AND SPECS
 
-### ## HERO:
+### HERO:
   
 
 Fighter<br>
@@ -38,7 +38,7 @@ Solving the puzzles<br><br>
 
  
  
-### ## Side Character:
+### Side Character:
 High health score<br>
 Defense<br>
 Stealing<br>
@@ -64,7 +64,7 @@ Knowledge of healing herbs<br>
    
 
 
-### ## Villain:
+### Villain:
 Attack and defense<br>
 Most powerful character<br>
 Best weapons and armor<br>
@@ -79,5 +79,4 @@ Multiple damages simultaneously<br>
 Body suit holder<br>
 
 ## GAME MECH
-Hit points<br>
-Fog of war<br>
+![image](https://user-images.githubusercontent.com/115366046/195065922-5d2863a7-4bd0-4103-ace1-0394fbe336ac.png)
