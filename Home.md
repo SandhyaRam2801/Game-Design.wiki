@@ -8,6 +8,8 @@ The beginning of the game, the story shifts to 2020 JAN (pandemic) in India. Her
 •	Ether (spirit)<br>
 •	Prithvi (Earth)<br>
 •	Teja (fire)<br>
+![image](https://user-images.githubusercontent.com/115366046/195066505-96d501e8-5f88-4b24-a260-fa140567e65f.png)
+
  <br>
 The Qing people -----came to know about the future problem and its solution [5 gems]so they wanted it and also tried to steel our mahaboota. For the safety of the gem, it was separated to five locations according to their name. the combination of it has the power to solve the infection and the infected people in 2020.<br>
 
@@ -26,6 +28,8 @@ In 2nd level both the gang will meet (yash and thieves) where we will have some 
 
 ### HERO:
   
+![image](https://user-images.githubusercontent.com/115366046/195066602-b66e4748-2982-4879-8274-fe90c1d0ae4b.png)
+![image](https://user-images.githubusercontent.com/115366046/195066633-8fd5859c-c7ee-46ac-a04d-bc5e84875ea5.png)
 
 Fighter<br>
 High health score <br>
@@ -39,6 +43,9 @@ Solving the puzzles<br><br>
  
  
 ### Side Character:
+![image](https://user-images.githubusercontent.com/115366046/195066680-2af2ee99-eba1-46e7-9cff-b50b9cbb6dd5.png)
+![image](https://user-images.githubusercontent.com/115366046/195066703-1417653b-674c-4f48-8a39-1388c5ff3c8e.png)
+
 High health score<br>
 Defense<br>
 Stealing<br>
@@ -65,6 +72,9 @@ Knowledge of healing herbs<br>
 
 
 ### Villain:
+![image](https://user-images.githubusercontent.com/115366046/195066737-d504dac9-f961-4de0-a98a-201e0bfd45fb.png)
+![image](https://user-images.githubusercontent.com/115366046/195066755-47a0fe13-c1d3-458a-a73f-1d0f6a95d9fe.png)
+
 Attack and defense<br>
 Most powerful character<br>
 Best weapons and armor<br>
@@ -79,4 +89,11 @@ Multiple damages simultaneously<br>
 Body suit holder<br>
 
 ## GAME MECH
-![image](https://user-images.githubusercontent.com/115366046/195065922-5d2863a7-4bd0-4103-ace1-0394fbe336ac.png)
+Turns<br>
+Different Types of movements(Running, Crawling, Jumping)<br>
+Time limit<br>
+Collection/Gathering<br>
+Shooting<br>
+Aiming<br>
+Switching Weapons<br>
+Pulling/Pushing<br>
